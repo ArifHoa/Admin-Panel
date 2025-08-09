@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel - Users</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .sidebar {
+      min-height: 100vh;
+      background-color: #343a40;
+      color: white;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+    }
+    .sidebar a:hover {
+      background-color: #495057;
+    }
+    .active {
+      background-color: #495057;
+    }
+    .table img {
+      width: 40px;
+      height: 40px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar -->
+    <div class="col-md-2 sidebar p-3">
+      <h4 class="text-white mb-4"><i class="fas fa-store"></i> Admin</h4>
+      <a href="index.html"><i class="fas fa-home me-2"></i> Dashboard</a>
+      <a href="products.html"><i class="fas fa-box me-2"></i> Products</a>
+      <a href="orders.html"><i class="fas fa-shopping-cart me-2"></i> Orders</a>
+      <a href="users.html" class="active"><i class="fas fa-users me-2"></i> Users</a>
+      <a href="settings.html"><i class="fas fa-cog me-2"></i> Settings</a>
+    </div>
+
+    <!-- Main content -->
+    <div class="col-md-10 p-4">
+      <h2><i class="fas fa-users me-2"></i> Users</h2>
+      <div class="table-responsive mt-4">
+        <table class="table table-bordered table-hover bg-white">
+          <thead class="table-dark">
+            <tr>
+              <th>Image</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Joined</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img src="https://i.pravatar.cc/40?img=1" alt="user"></td>
+              <td>Arif Hossain</td>
+              <td>arif@example.com</td>
+              <td>Admin</td>
+              <td>2023-05-01</td>
+              <td>
+                <button class="btn btn-sm btn-warning"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i></button>
+              </td>
+            </tr>
+            <tr>
+              <td><img src="https://i.pravatar.cc/40?img=2" alt="user"></td>
+              <td>Mehedi Hasan</td>
+              <td>mehedi@example.com</td>
+              <td>Customer</td>
+              <td>2023-06-12</td>
+              <td>
+                <button class="btn btn-sm btn-warning"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i></button>
+              </td>
+            </tr>
+            <tr>
+              <td><img src="https://i.pravatar.cc/40?img=3" alt="user"></td>
+              <td>Sumaiya Akter</td>
+              <td>sumaiya@example.com</td>
+              <td>Customer</td>
+              <td>2023-07-08</td>
+              <td>
+                <button class="btn btn-sm btn-warning"><i class="fas fa-edit"></i></button>
+                <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i></button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
