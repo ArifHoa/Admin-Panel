@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Settings Panel</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+
+
+
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+    <h2 class="mb-4">Settings Panel</h2>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <i class='fas fa-cart-plus' style='font-size:24px'></i>
+      </a>
+     
+      <div class="d-flex">
+        <a href="orders.html" class="btn btn-outline-light me-2"><i class="fas fa-box"></i> Orders</a>
+        <a href="user.html" class="btn btn-outline-light me-2"><i class="fas fa-users"></i> Users</a>
+        <a href="settings.html" class="btn btn-outline-light"><i class="fas fa-cog"></i> Settings</a>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">🔑 Change Password</h5>
+                <input type="password" class="form-control mb-2" placeholder="New Password" />
+                <button class="btn btn-primary">Update Password</button>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">🌐 Site Settings</h5>
+                <input type="text" class="form-control mb-2" placeholder="Site Name" />
+                <input type="text" class="form-control mb-2" placeholder="Tagline" />
+                <button class="btn btn-success">Save Changes</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">🎨 Theme Mode</h5>
+                <select class="form-select">
+                    <option value="light">Light Mode</option>
+                    <option value="dark">Dark Mode</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
